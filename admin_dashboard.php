@@ -34,7 +34,7 @@ if (!isset($_SESSION['login']) || $_SESSION['role'] !== 'admin') {
                             <div class="card-body text-center">
                                 <h5 class="card-title text-primary">Kelola Stok</h5>
                                 <p class="card-text small">Tambah atau update bahan baku.</p>
-                                <a href="#" class="btn btn-primary btn-sm w-100">Buka</a>
+                                <a href="stok.php" class="btn btn-primary btn-sm w-100">Buka</a>
                             </div>
                         </div>
                     </div>
