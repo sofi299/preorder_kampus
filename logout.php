@@ -1,7 +1,9 @@
-<?php 
-session_start();
-session_destroy();
+<?php
+session_start(); // Memulai sesi
+session_unset(); // Menghapus semua variabel sesi
+session_destroy(); // Menghancurkan sesi secara total
+
+// Mengarahkan kembali ke halaman login
 header("Location: login.php");
 exit;
 ?>
-
